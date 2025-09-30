@@ -1,24 +1,40 @@
 {
   "name": "influencehub-backend",
   "version": "1.0.0",
-  "description": "InfluenceHub Backend API Server",
+  "description": "InfluenceHub Backend API Server - Express.js API for connecting brands and creators",
   "main": "dist/index.js",
-  "type": "module",
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "nodemon --exec ts-node --esm src/index.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "dev:watch": "nodemon --exec ts-node src/index.ts --watch src",
+    "lint": "echo \"Backend linting will be implemented in Phase 2\" && exit 0",
+    "test": "echo \"Backend tests will be implemented in Phase 2\" && exit 0",
+    "clean": "rimraf dist",
+    "type-check": "tsc --noEmit"
   },
   "keywords": [
     "influencer",
     "marketing",
     "api",
     "express",
-    "typescript"
+    "typescript",
+    "nodejs",
+    "rest-api",
+    "jwt",
+    "postgresql"
   ],
-  "author": "InfluenceHub Team",
+  "author": {
+    "name": "Vivek Rai",
+    "email": "vivek@influencehub.com",
+    "url": "https://github.com/VivekRai-gif"
+  },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VivekRai-gif/influencerhub.git",
+    "directory": "backend"
+  },
   "dependencies": {
     "@types/morgan": "^1.9.10",
     "bcryptjs": "^2.4.3",
@@ -38,6 +54,7 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^20.19.17",
     "nodemon": "^3.1.10",
+    "rimraf": "^5.0.5",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
   },

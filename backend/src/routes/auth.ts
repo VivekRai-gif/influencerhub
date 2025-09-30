@@ -38,5 +38,4 @@ router.post('/refresh', (req: Request, res: Response) => {
     message: 'Token refresh endpoint not implemented yet'
   });
 });
-
 export default router;
